@@ -1,13 +1,9 @@
-Here is the translated and culturally adapted English README, formatted specifically for an English-speaking tech and NLP audience. I ensured terms like "шинглы" and "канцелярит" were adapted to their industry-standard English equivalents ("n-grams/string matching" and "bureaucratese/corporate speak").
-
------
-
 # 🔍 Orhuman: Stylometry and AI Text Detection
 
-Updated March 14
+Updated 7 August 2026
 
 [![Status: Active](https://img.shields.io/badge/Status-Active-success.svg)]()
-[![Language: RU](https://img.shields.io/badge/Language-Russian-blue.svg)]()
+[![Language: EN](https://img.shields.io/badge/Language-English-blue.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)]()
 
 **Orhuman** is an open-source research initiative and a working algorithm in the field of text forensics. We study the linguistic, structural, and semantic patterns of Large Language Models (LLMs) to distinguish organic, human-authored text from machine generation.
@@ -51,7 +47,3 @@ This repository is open for discussion. If you have discovered a new generation 
 -----
 
 *Orhuman — Finding the human in the loop.*
-
------
-
-Would you like me to draft a sample GitHub "Issue" template in English so that users can standardize how they report False Positives or suggest new patterns?
